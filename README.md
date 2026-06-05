@@ -40,7 +40,7 @@ Hamiltonian          — sum of terms, each declared over a set of cells
 ## Using as a submodule in another project
 
 ```bash
-git submodule add https://github.com/YOU/lattice-hamiltonians.git deps/lattice-hamiltonians
+git submodule add https://github.com/jpintobarros/lattice-hamiltonians.git deps/lattice-hamiltonians
 pip install -e deps/lattice-hamiltonians
 ```
 
